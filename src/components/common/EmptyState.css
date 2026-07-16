@@ -1,0 +1,25 @@
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-xl);
+  text-align: center;
+}
+
+.empty-state__illustration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-state__message {
+  color: var(--color-text-secondary);
+}
+
+.empty-state__action {
+  width: 100%;
+  max-width: 240px;
+  margin-top: var(--spacing-sm);
+}

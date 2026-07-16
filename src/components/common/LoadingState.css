@@ -1,0 +1,28 @@
+.loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-xl);
+}
+
+.loading-state__spinner {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2.5px solid var(--color-cream-border);
+  border-top-color: var(--color-turmeric);
+  animation: loading-spin 0.8s linear infinite;
+}
+
+.loading-state__message {
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+@keyframes loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

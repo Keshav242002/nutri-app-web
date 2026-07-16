@@ -1,0 +1,70 @@
+:root {
+  /* --- Indigo Navy --- */
+  --color-navy-deep: #1E1B2E;
+  --color-navy-mid: #2A2640;
+  --color-navy-light: #3D3858;
+  --color-navy-subtle: #EEEDF4;
+
+  /* --- Turmeric Gold --- */
+  --color-turmeric: #F5A623;
+  --color-turmeric-light: #FDC96A;
+  --color-turmeric-dim: rgba(245, 166, 35, 0.32);
+  --color-amber-deep: #835500;
+
+  /* --- Warm Cream --- */
+  --color-cream: #FDFAF4;
+  --color-cream-deep: #F2EFE4;
+  --color-cream-border: #E8E3D5;
+
+  /* --- Pure --- */
+  --color-white: #FFFFFF;
+
+  /* --- Text --- */
+  --color-text-primary: #1E1B2E;
+  --color-text-secondary: #6B6578;
+  --color-text-hint: #ADA8BA;
+  --color-text-on-dark: #FDFAF4;
+  --color-text-on-dark-secondary: #BDB8CC;
+
+  /* --- Semantic --- */
+  --color-success: #4A7C5E;
+  --color-success-light: #E8F4ED;
+  --color-error: #BA1A1A;
+  --color-error-light: #FFDAD6;
+
+  /* --- Macro Tracking --- */
+  --color-macro-protein: #C2541E;
+  --color-macro-carbs: #E0A53F;
+  --color-macro-fat: #D98A9E;
+  --color-macro-fiber: #7BA88E;
+
+  /* --- Spacing (4px base grid) --- */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+  --spacing-screen-h: 20px;
+  --spacing-screen-v: 24px;
+
+  /* --- Border Radius --- */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;        /* buttons, inputs */
+  --radius-lg: 16px;        /* cards */
+  --radius-xl: 24px;        /* large cards, modals */
+  --radius-xxl: 32px;       /* hero cards */
+  --radius-pill: 999px;     /* pills, progress bars */
+  --radius-bottom-sheet: 28px;
+
+  /* --- Shadows (Navy Deep at low opacity) --- */
+  --shadow-card: 0 4px 24px rgba(30, 27, 46, 0.04);
+  --shadow-button: 0 2px 8px rgba(30, 27, 46, 0.06);
+  --shadow-modal: 0 8px 32px rgba(30, 27, 46, 0.12);
+
+  /* --- Transitions --- */
+  --transition-fast: 150ms ease;
+  --transition-normal: 280ms ease;
+  --transition-slow: 450ms ease;
+}

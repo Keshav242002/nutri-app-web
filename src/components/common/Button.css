@@ -1,0 +1,80 @@
+.btn {
+  height: 52px;
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity var(--transition-fast);
+}
+
+.btn__content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn__icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* --- Variants --- */
+
+.btn--primary {
+  background: var(--color-turmeric);
+  color: var(--color-navy-deep);
+}
+
+.btn--secondary {
+  background: var(--color-navy-deep);
+  color: var(--color-white);
+  border: 1px solid var(--color-navy-deep);
+}
+
+.btn--destructive {
+  background: var(--color-error);
+  color: var(--color-white);
+}
+
+.btn--text {
+  background: transparent;
+  color: var(--color-text-secondary);
+}
+
+/* --- Disabled --- */
+
+.btn--disabled {
+  cursor: not-allowed;
+  color: var(--color-text-hint);
+}
+
+.btn--primary.btn--disabled {
+  background: var(--color-cream-border);
+}
+
+.btn--secondary.btn--disabled,
+.btn--destructive.btn--disabled,
+.btn--text.btn--disabled {
+  opacity: 0.5;
+}
+
+/* --- Loading spinner --- */
+
+.btn__spinner {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  animation: btn-spin 0.7s linear infinite;
+}
+
+@keyframes btn-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
